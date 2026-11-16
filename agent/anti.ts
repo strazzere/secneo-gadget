@@ -1,6 +1,6 @@
 import Java from "frida-java-bridge";
 import { log } from "./logger.js";
-import { Stack } from "./stack.js";
+import { Stack } from "frida-stack";
 
 const debug = true;
 

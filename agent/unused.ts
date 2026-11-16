@@ -1,5 +1,5 @@
 import { log } from "./logger";
-import { Stack } from "./stack";
+import { Stack } from "frida-stack";
 
 const systemPropertyGetPtr = Module.findGlobalExportByName(
   "__system_property_get",

@@ -1,5 +1,5 @@
 import { log } from "./logger.js";
-import { Stack } from "./stack.js";
+import { Stack } from "frida-stack";
 
 // Script to gather the shared library from disk and also
 // from memory utilizing Frida. After reading the file from

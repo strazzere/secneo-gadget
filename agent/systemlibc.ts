@@ -1,5 +1,5 @@
 import { log } from "./logger";
-import { Stack } from "./stack";
+import { Stack } from "frida-stack";
 
 const debug = true;
 

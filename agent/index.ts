@@ -5,7 +5,7 @@ import { dlopenExtHook } from "./jni.js";
 import { hookCallFunction } from "./linker.js";
 import { log } from "./logger.js";
 import { forceLoadClasses, hookDexHelper, secneoJavaHooks } from "./secneo.js";
-import { Stack } from "./stack.js";
+import { Stack } from "frida-stack";
 
 // Oddly this is a string
 const targetedAndroidVersion = "13";

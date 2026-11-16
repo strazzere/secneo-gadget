@@ -2,7 +2,7 @@ import Java from "frida-java-bridge";
 import { getPackageName, writeDexToFile } from "./dex.js";
 import { log } from "./logger.js";
 import { NeedleMap } from "./needle.js";
-import { Stack } from "./stack.js";
+import { Stack } from "frida-stack";
 
 const targetLibrary = "libDexHelper.so";
 const debug = false;
